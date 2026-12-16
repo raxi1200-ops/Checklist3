@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="6dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardBackgroundColor="#FFFFFF"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:strokeWidth="0dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp">
+
+        <!-- Indicador de Prioridad -->
+        <View
+            android:id="@+id/viewPriorityIndicator"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Título de la tarea -->
+        <TextView
+            android:id="@+id/tvTaskTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="8dp"
+            android:text="Nombre de la tarea"
+            android:textColor="#0F172A"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/cbTaskCompleted"
+            app:layout_constraintStart_toEndOf="@id/viewPriorityIndicator"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Descripción / Notas de la tarea -->
+        <TextView
+            android:id="@+id/tvTaskDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="3dp"
+            android:layout_marginEnd="8dp"
+            android:text="Notas o descripción"
+            android:textColor="#64748B"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toStartOf="@id/cbTaskCompleted"
+            app:layout_constraintStart_toEndOf="@id/viewPriorityIndicator"
+            app:layout_constraintTop_toBottomOf="@id/tvTaskTitle" />
+
+        <!-- Fecha asignada -->
+        <TextView
+            android:id="@+id/tvTaskDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="6dp"
+            android:text="10/12/2026"
+            android:textColor="#0D9488"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/viewPriorityIndicator"
+            app:layout_constraintTop_toBottomOf="@id/tvTaskDescription" />
+
+        <!-- Miniatura de foto adjunta -->
+        <ImageView
+            android:id="@+id/ivTaskPhoto"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="8dp"
+            android:background="#E2E8F0"
+            android:contentDescription="Foto adjunta de la nota"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            app:layout_constraintStart_toEndOf="@id/viewPriorityIndicator"
+            app:layout_constraintTop_toBottomOf="@id/tvTaskDate" />
+
+        <!-- Checkbox de completado -->
+        <CheckBox
+            android:id="@+id/cbTaskCompleted"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:buttonTint="#0D9488"
+            android:contentDescription="Marcar tarea como completada"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btnPlayAudio"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Botón reproducir audio (Text-to-Speech) -->
+        <ImageButton
+            android:id="@+id/btnPlayAudio"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Escuchar audio de la nota"
+            android:padding="6dp"
+            android:src="@drawable/ic_speaker"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btnDeleteTask"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Botón eliminar -->
+        <ImageButton
+            android:id="@+id/btnDeleteTask"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Eliminar tarea"
+            android:padding="6dp"
+            android:src="@android:drawable/ic_menu_delete"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="#94A3B8" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

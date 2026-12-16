@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectInspectionProfilesVisibleTreeState">
+    <entry key="Project Default">
+      <profile-state>
+        <expanded-state>
+          <State>
+            <id>Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Corrección</id>
+          </State>
+          <State>
+            <id>General</id>
+          </State>
+          <State>
+            <id>Inyección de lenguaje</id>
+          </State>
+          <State>
+            <id>JSON y JSON5</id>
+          </State>
+          <State>
+            <id>Java</id>
+          </State>
+          <State>
+            <id>Java 10Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Java 11Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Java 14Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Java 15Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Java 16Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Java 21Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Java 23Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Java 25Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Java 26Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Java 5Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Java 7Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Java 8Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Java 9Ayudas para la migración del nivel de lenguaje JavaJava</id>
+          </State>
+          <State>
+            <id>Problemas de nivel de lenguaje JavaJava</id>
+          </State>
+        </expanded-state>
+        <selected-state>
+          <State>
+            <id>Definido por el usuario</id>
+          </State>
+        </selected-state>
+      </profile-state>
+    </entry>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" default="true" project-jdk-name="jbr-25" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+  <component name="VisualizationToolProject">
+    <option name="state">
+      <ProjectState>
+        <option name="scale" value="0.14304565429687502" />
+      </ProjectState>
+    </option>
+  </component>
+</project>
